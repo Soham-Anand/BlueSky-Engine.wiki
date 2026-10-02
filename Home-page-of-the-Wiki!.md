@@ -1,7 +1,5 @@
 # Welcome to the BlueSky-Engine wiki!
 
-<img width="1280" height="720" alt="splash" src="https://github.com/user-attachments/assets/7f208a5c-94d7-4e1e-ae53-78d1cc1ba54e" />
-
 I'm Soham Anand, the Developer of BlueSky Engine and I am delighted to say that BlueSky Engine is one of my biggest decisions in my life.
 This game engine sparked in my mind when I saw my old PC struggling to run even the less-demanding games. Seeing that, I thought to myself "What if I make a game engine so efficient to run a heavy game with Ray Tracing?", then I researched for about 1-2 months then got to know about optimisation/efficiency techniques which when combined, would create the most efficient solution for rendering bleeding edge graphics on pretty weak computers. 
 
