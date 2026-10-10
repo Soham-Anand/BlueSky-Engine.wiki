@@ -19,7 +19,7 @@ advanced graphics run on weak hardware.
 
 ## Background reading
 
-- [[Story|Home-page-of-the-Wiki!]] — why this engine exists (author's notes)
+- [[Story|Author's Notes]] — why this engine exists (author's notes)
 - `StrataEngine.md`, `StrataPackPlan.md`, `StrataForgePlan.md` in the repo root —
   the material system doctrine, the import contract, and the asset-tool plan
 - `Blender/README.md` — the Ease addon workflow
